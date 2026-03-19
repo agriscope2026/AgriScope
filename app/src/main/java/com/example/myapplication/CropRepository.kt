@@ -17,7 +17,7 @@ object CropRepository {
     private val _currentUser = MutableStateFlow<User?>(null)
     val currentUser: StateFlow<User?> = _currentUser.asStateFlow()
 
-    private const val DB_URL = "https://agriplanner-a8745-default-rtdb.firebaseio.com"
+    private const val DB_URL = "https://agriscope-55c6d-default-rtdb.firebaseio.com"
 
     fun init(context: Context) {
         if (_database.value == null) {

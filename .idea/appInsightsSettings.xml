@@ -9,9 +9,9 @@
               <option name="connection">
                 <ConnectionSetting>
                   <option name="appId" value="com.example.myapplication" />
-                  <option name="mobileSdkAppId" value="1:637356269306:android:cf2d336505ad96c993f343" />
-                  <option name="projectId" value="agriplanner-a8745" />
-                  <option name="projectNumber" value="637356269306" />
+                  <option name="mobileSdkAppId" value="1:892594700017:android:e17374a957d28f20233350" />
+                  <option name="projectId" value="agriscope-55c6d" />
+                  <option name="projectNumber" value="892594700017" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

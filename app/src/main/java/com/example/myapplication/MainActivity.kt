@@ -148,7 +148,7 @@ fun LoginScreen(navController: NavController) {
             tint = MaterialTheme.colorScheme.primary
         )
         Spacer(modifier = Modifier.height(16.dp))
-        Text("AgriPlanner", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold)
+        Text("AgriScope", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold)
         Text("Sustainable Farming Projection", style = MaterialTheme.typography.bodyMedium, color = Color.Gray)
         
         Spacer(modifier = Modifier.height(48.dp))
@@ -221,7 +221,7 @@ fun RegisterScreen(navController: NavController) {
         verticalArrangement = Arrangement.Top
     ) {
         Spacer(modifier = Modifier.height(40.dp))
-        Text("Join AgriPlanner", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold)
+        Text("Join AgriScope", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold)
         Spacer(modifier = Modifier.height(24.dp))
         
         OutlinedTextField(value = username, onValueChange = { username = it }, label = { Text("Username") }, modifier = Modifier.fillMaxWidth().height(56.dp), shape = RoundedCornerShape(12.dp))
