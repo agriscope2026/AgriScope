@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "637356269306",
+    "project_id": "agriplanner-a8745",
+    "storage_bucket": "agriplanner-a8745.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637356269306:android:cf2d336505ad96c993f343",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIGuCvq1cGbC0CxQsjDRzpCR0-qQqzjtY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

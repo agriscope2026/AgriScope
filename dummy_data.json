@@ -1,0 +1,256 @@
+{
+  "crops": {
+    "-Oo-1uKrrHQ4YrGFzDOw": {
+      "barangay": "Poblacion",
+      "cropName": "Lettuce Green Ice",
+      "expectedYieldKg": 1200,
+      "fieldArea": 500,
+      "harvestingDate": "04/08/2026",
+      "id": "-Oo-1uKrrHQ4YrGFzDOw",
+      "municipality": "Tinoc",
+      "plantingDate": "03/18/2026",
+      "province": "Ifugao",
+      "tradingPost": "La Trinidad Vegetable Trading Post",
+      "userId": "09745ed0-3ec8-4a23-a4f9-98c603223962"
+    },
+    "-Oo-5H1cfUPmCQfaJRVF": {
+      "barangay": "Puguis",
+      "cropName": "Lettuce Green Ice",
+      "expectedYieldKg": 600,
+      "fieldArea": 400,
+      "harvestingDate": "03/25/2026",
+      "id": "-Oo-5H1cfUPmCQfaJRVF",
+      "municipality": "La Trinidad",
+      "plantingDate": "02/02/2026",
+      "province": "Benguet",
+      "tradingPost": "La Trinidad Vegetable Trading Post",
+      "userId": "farmer_admin_id"
+    },
+    "-Oo2QEOhRC-7dAghpAO5": {
+      "barangay": "Sadsadan",
+      "cropName": "Cabbage",
+      "expectedYieldKg": 20000,
+      "fieldArea": 10000,
+      "harvestingDate": "06/30/2026",
+      "id": "-Oo2QEOhRC-7dAghpAO5",
+      "municipality": "Bauko",
+      "plantingDate": "03/01/2026",
+      "province": "Mountain Province",
+      "tradingPost": "La Trinidad Vegetable Trading Post",
+      "userId": "1617ba3b-5098-48fb-85c9-cc1961c7b9c2"
+    },
+    "crop_001": {
+      "barangay": "Puguis",
+      "cropName": "Potato",
+      "expectedYieldKg": 1500,
+      "fieldArea": 500,
+      "harvestingDate": "04/20/2026",
+      "id": "crop_001",
+      "municipality": "La Trinidad",
+      "plantingDate": "01/15/2026",
+      "province": "Benguet",
+      "tradingPost": "BAPTC (Benguet Agri-Pinoy Trading Center)",
+      "userId": "farmer_admin_id"
+    },
+    "crop_002": {
+      "barangay": "Paoay",
+      "cropName": "Cabbage",
+      "expectedYieldKg": 2500,
+      "fieldArea": 800,
+      "harvestingDate": "05/10/2026",
+      "id": "crop_002",
+      "municipality": "Atok",
+      "plantingDate": "02/01/2026",
+      "province": "Benguet",
+      "tradingPost": "La Trinidad Vegetable Trading Post",
+      "userId": "farmer_juan_id"
+    },
+    "crop_003": {
+      "barangay": "Puguis",
+      "cropName": "Carrot",
+      "expectedYieldKg": 1200,
+      "fieldArea": 400,
+      "harvestingDate": "04/15/2026",
+      "id": "crop_003",
+      "municipality": "La Trinidad",
+      "plantingDate": "01/10/2026",
+      "province": "Benguet",
+      "tradingPost": "BAPTC (Benguet Agri-Pinoy Trading Center)",
+      "userId": "farmer_admin_id"
+    },
+    "crop_004": {
+      "barangay": "Paoay",
+      "cropName": "Potato",
+      "expectedYieldKg": 3000,
+      "fieldArea": 1000,
+      "harvestingDate": "06/15/2026",
+      "id": "crop_004",
+      "municipality": "Atok",
+      "plantingDate": "03/01/2026",
+      "province": "Benguet",
+      "tradingPost": "Abatan Market (Buguias)",
+      "userId": "farmer_juan_id"
+    }
+  },
+  "metadata": {
+    "highland_crops": [
+      "Potato",
+      "Cabbage",
+      "Tomato",
+      "Radish",
+      "Carrot",
+      "Wombok",
+      "Broccoli",
+      "Cauliflower",
+      "Celery",
+      "Snap Peas",
+      "Bell Pepper",
+      "Parsley",
+      "Spinach",
+      "Strawberry",
+      "Sweet Peas",
+      "Chayote",
+      "Lettuce Green Ice",
+      "Lettuce Romaine",
+      "Lettuce Iceberg"
+    ],
+    "provinces": [
+      "Abra",
+      "Apayao",
+      "Benguet",
+      "Ifugao",
+      "Kalinga",
+      "Mountain Province"
+    ],
+    "municipalities": {
+      "Abra": ["Bangued", "Bucay", "Daguioman", "Danglas", "Dolores", "La Paz", "Lacub", "Lagangilang", "Lagayan", "Langiden", "Licuan-Baay", "Luba", "Malibcong", "Manabo", "Peñarrubia", "Pidigan", "Pilar", "Sallapadan", "San Isidro", "San Juan", "San Quintin", "Tayum", "Tineg", "Tubo", "Villaviciosa"],
+      "Apayao": ["Calanasan", "Conner", "Flora", "Kabugao", "Luna", "Pudtol", "Santa Marcela"],
+      "Benguet": ["Atok", "Bakun", "Bokod", "Buguias", "Itogon", "Kabayan", "Kapangan", "Kibungan", "La Trinidad", "Mankayan", "Sablan", "Tuba", "Tublay", "Baguio City"],
+      "Ifugao": ["Aguinaldo", "Alfonso Lista", "Asipulo", "Banaue", "Hingyon", "Hungduan", "Kiangan", "Lagawe", "Lamut", "Mayoyao", "Tinoc"],
+      "Kalinga": ["Balbalan", "Lubuagan", "Pasil", "Pinukpuk", "Rizal", "Tabuk City", "Tanudan", "Tinglayan"],
+      "Mountain Province": ["Barlig", "Bauko", "Besao", "Bontoc", "Natonin", "Paracelis", "Sabangan", "Sadanga", "Sagada", "Tadian"]
+    },
+    "barangays": {
+      "Atok": ["Abiang", "Calasipan", "Cattubo", "Ngalin", "Paoay", "Pasdong", "Poblacion", "Sankalan", "Topdac"],
+      "Buguias": ["Abatan", "Amam-o", "Bacun-Ebew", "Buyacaoan", "Calamagan", "Catlubong", "Loo", "Natubleng", "Poblacion"],
+      "La Trinidad": ["Alapang", "Alno", "Ambiong", "Balili", "Beckel", "Bineng", "Cruz", "Lubas", "Pico", "Poblacion", "Puguis", "Shilan", "Tawang", "Wangal"],
+      "Mankayan": ["Balili", "Bedbed", "Bulalacao", "Cabiten", "Colalo", "Guinaoang", "Poblacion", "Sapid", "Tabio", "Taneg"],
+      "Kibungan": ["Bad-ayan", "Banarel", "Madaymen", "Palina", "Poblacion", "Sagpat", "Tacadang"],
+      "Bakun": ["Ampusongan", "Bagu", "Dalipey", "Gambang", "Kayapa", "Poblacion", "Sinacbat"],
+      "Bauko": ["Abatan", "Bagnen Oriente", "Bagnen Proper", "Guinzadan Central", "Guinzadan Norte", "Guinzadan Sur", "Mount Data", "Mabaay", "Poblacion", "Sadsadan"],
+      "Sagada": ["Aguid", "Ambasing", "Bangaan", "Dagdag", "Demang", "Fidelisan", "Madongo", "Poblacion", "Tanulong"],
+      "Bontoc": ["Bayyo", "Bontoc Ili", "Can-eo", "Guinaang", "Mainit", "Maligcong", "Poblacion", "Talubin"],
+      "Banaue": ["Amganad", "Batad", "Bocos", "Cambulo", "Poblacion", "Tam-an", "Viewpoint"],
+      "Tinoc": ["Ahin", "Ap-apid", "Binablayan", "Danggo", "Gumahang", "Luhong", "Poblacion", "Tukucan"],
+      "Lagawe": ["Abinuan", "Boliwong", "Burnay", "Cudog", "Poblacion East", "Poblacion West"],
+      "Tabuk City": ["Agbannawag", "Appas", "Bulanao", "Dagupan Centro", "Ipil", "Lacnog", "Nambaran"],
+      "Bangued": ["Angad", "Cosili East", "Poblacion", "Santa Rosa"],
+      "Luna": ["Capagaypayan", "Poblacion", "Quirino", "San Isidro"]
+    },
+    "trading_posts": [
+      "BAPTC (Benguet Agri-Pinoy Trading Center)",
+      "La Trinidad Vegetable Trading Post",
+      "Baguio City Public Market",
+      "Sadsadan Trading Post",
+      "Abatan Market (Buguias)",
+      "Abatan Market (Bauko)",
+      "Tabuk City Trading Center",
+      "Banaue Public Market",
+      "Bambang Nueva Vizcaya Trading Post (Nearby Route)"
+    ],
+    "years": ["2024", "2025", "2026", "2027", "2028"],
+    "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+  },
+  "users": {
+    "09745ed0-3ec8-4a23-a4f9-98c603223962": {
+      "barangay": "Poblacion",
+      "id": "09745ed0-3ec8-4a23-a4f9-98c603223962",
+      "municipality": "Tinoc",
+      "password": "alfred",
+      "province": "Ifugao",
+      "username": "alfred"
+    },
+    "1617ba3b-5098-48fb-85c9-cc1961c7b9c2": {
+      "barangay": "Sadsadan",
+      "id": "1617ba3b-5098-48fb-85c9-cc1961c7b9c2",
+      "municipality": "Bauko",
+      "password": "12345",
+      "province": "Mountain Province",
+      "username": "sante"
+    },
+    "farmer_admin_id": {
+      "barangay": "Puguis",
+      "id": "farmer_admin_id",
+      "municipality": "La Trinidad",
+      "password": "password123",
+      "province": "Benguet",
+      "username": "admin"
+    },
+    "farmer_juan_id": {
+      "barangay": "Paoay",
+      "id": "farmer_juan_id",
+      "municipality": "Atok",
+      "password": "password123",
+      "province": "Benguet",
+      "username": "juan_farmer"
+    }
+  },
+  "vegetable_prices": {
+    "price_001": {
+      "id": "price_001",
+      "maxPrice": 60,
+      "minPrice": 50,
+      "name": "Potato",
+      "unit": "kg"
+    },
+    "price_002": {
+      "id": "price_002",
+      "maxPrice": 18,
+      "minPrice": 10,
+      "name": "Cabbage",
+      "unit": "kg"
+    },
+    "price_003": {
+      "id": "price_003",
+      "maxPrice": 40,
+      "minPrice": 30,
+      "name": "Carrot",
+      "unit": "kg"
+    },
+    "price_004": {
+      "id": "price_004",
+      "maxPrice": 16,
+      "minPrice": 12,
+      "name": "Wombok",
+      "unit": "kg"
+    },
+    "price_005": {
+      "id": "price_005",
+      "maxPrice": 60,
+      "minPrice": 50,
+      "name": "Broccoli",
+      "unit": "kg"
+    },
+    "price_006": {
+      "id": "price_006",
+      "maxPrice": 48,
+      "minPrice": 40,
+      "name": "Cauliflower",
+      "unit": "kg"
+    },
+    "price_007": {
+      "id": "price_007",
+      "maxPrice": 15,
+      "minPrice": 10,
+      "name": "Lettuce Iceberg",
+      "unit": "kg"
+    },
+    "price_008": {
+      "id": "price_008",
+      "maxPrice": 180,
+      "minPrice": 100,
+      "name": "Strawberry",
+      "unit": "kg"
+    }
+  }
+}
